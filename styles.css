@@ -130,7 +130,7 @@ h2 { font-size: clamp(2.55rem, 5vw, 4.65rem); line-height: 1.02; text-wrap: bala
   min-height: 2.75rem; border: 0; border-radius: .95rem; padding: .3rem .7rem;
   background: transparent; color: var(--graphite); font-size: .875rem; font-weight: 800; cursor: pointer;
 }
-.filters button:hover { background: var(--white); }
+.filters button[aria-pressed="false"]:hover { background: var(--white); }
 .filters [aria-pressed="true"] { background: var(--accent); color: var(--white); }
 .service-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .9rem; }
 .service-card {
